@@ -5,7 +5,7 @@ RuVanced — независимый клиент RUTUBE для комфортн�
 
 Бесплатно для Android 9 и новее. Разработчик — Vencedor.
 
-[Скачать RuVanced 1.0.8 для Android 9 и новее](https://github.com/Vencedor037/RuVanced/raw/refs/heads/main/RuVanced-1.0.8.apk) · [Что изменилось](CHANGELOG.md) · [Контрольная сумма SHA-256](SHA256SUMS.txt)
+[Скачать RuVanced 1.0.8 для Android 9 и новее](https://github.com/Vencedor037/RuVanced/raw/refs/heads/main/RuVanced-1.0.8.apk) · [Telegram-канал — новости и обновления](https://t.me/RuVanced) · [Что изменилось](CHANGELOG.md) · [Контрольная сумма SHA-256](SHA256SUMS.txt)
 
 ## Как слушать в дороге
 
